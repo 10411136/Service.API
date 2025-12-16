@@ -1,0 +1,6 @@
+@Service.EDI.API_HostAddress = http://localhost:5285
+
+GET {{Service.EDI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
